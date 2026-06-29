@@ -1,0 +1,7 @@
+TOKEN = "8954463557:AAE0WhfdyIr-G11bXKUc86rkFDsibS6SB2I"
+
+CHANNEL_USERNAME = "@source_adam"
+
+BOT_NAME = "بوت تحميل تيك توك"
+
+ADMIN_ID = 123456789
